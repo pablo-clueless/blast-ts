@@ -36,8 +36,8 @@
     }
   },
   "scripts": {
-    "build": "napi build --platform --release --features node --cargo-flags=--no-default-features",
-    "build:debug": "napi build --platform --features node --cargo-flags=--no-default-features",
+    "build": "node initiate && napi build --platform --release --features node --cargo-flags=--no-default-features",
+    "build:debug": "node initiate && napi build --platform --features node --cargo-flags=--no-default-features",
     "test": "node --test test/index.ts",
     "report": "node test/report.mts"
   },
